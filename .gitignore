@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+outputs/
+*.wav
+*.flac
+*.mp3
+*.opus
+*.safetensors
+*.pth
+*.pt
+*.ckpt
+.env
